@@ -62,4 +62,79 @@ Your site is live at: https://your-username.github.io/portfolio/
 4. Reference them in `index.html` as `images/filename.jpg`
 
 **Important:** If a filename has spaces, encode them as `%20` in the HTML. For example:
+images/Screenshot 2026-09-20 144958.png ← the actual file
+images/Screenshot%202026-09-20%20144958.png ← what you write in HTML
 
+
+---
+
+## Custom Domain (Optional)
+
+If you own a domain (e.g., `wakhilekeiren.com`):
+
+1. Go to **Settings → Pages**
+2. Under **Custom domain**, enter your domain
+3. Add a CNAME record with your domain provider pointing to `YOUR-USERNAME.github.io`
+4. Wait for DNS propagation (up to 24 hours)
+5. Enable **Enforce HTTPS**
+
+---
+
+## Troubleshooting
+
+**Blank page after deploy?**
+- Open DevTools → Console → look for red errors
+- Check that `index.html` is at the repo root, not inside a subfolder
+
+**Images not loading?**
+- Check the filename — case matters (`Portrait.jpg` ≠ `portrait.jpg`)
+- Encode spaces as `%20`
+- Verify the image is in the `images/` folder
+
+**Styles not applying?**
+- All CSS is inline in `index.html`, so this shouldn't happen
+- If it does, check for a syntax error above the affected rule
+
+**Changes not showing?**
+- Hard refresh: `Ctrl + Shift + R`
+- Check that GitHub Pages finished building (green check on the Actions tab)
+- Try Incognito mode to rule out browser cache
+
+**404 on the live URL?**
+- Settings → Pages → make sure branch is `main` and folder is `/ (root)`
+- Wait 3–5 minutes — deploy can lag
+
+---
+
+## Performance Tips
+
+- Compress images before uploading — [tinypng.com](https://tinypng.com/) or [squoosh.app](https://squoosh.app/)
+- Aim for images under 200 KB each
+- Use `.webp` where possible (smaller file size)
+- Test with Lighthouse in DevTools → Audits
+
+---
+
+## Version History
+
+Every commit is a version. To revert:
+
+1. Go to the commit history
+2. Find the version you want
+3. Click on it → **Revert** (creates a new commit undoing the change)
+4. Or manually restore the file from that commit
+
+---
+
+## Rollback Plan
+
+If you break something and can't fix it:
+
+1. Go to your commits
+2. Find the last working commit
+3. Click **Browse files** at that commit
+4. Copy `index.html` from there
+5. Paste it into the current `index.html` via **Edit**
+6. Commit
+
+You're back to a working state.
