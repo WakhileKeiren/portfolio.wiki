@@ -27,21 +27,17 @@ The Writing section of the portfolio links to my essays on Substack — where I 
 - **RSS-friendly** — subscribers choose how they read
 - **Focused on writing** — no dancing, no hooks, just thoughts
 
-```html
-<div id="substack-feed"></div>
-<script src="https://wakhilekeiren.substack.com/embed"></script>
 
-
-https://substack.com/@wakhilekeiren/p-211882139 
-https://substack.com/@wakhilekeiren/p-211546340
-https://substack.com/@wakhilekeiren/p-204438305
-https://substack.com/@wakhilekeiren/p-202690370
-https://substack.com/@wakhilekeiren/p-200988351
-https://substack.com/@wakhilekeiren/p-200982839
-https://substack.com/@wakhilekeiren/p-199452221
-https://substack.com/@wakhilekeiren/p-199051609
-https://substack.com/@wakhilekeiren/p-199050188
-https://substack.com/@wakhilekeiren/p-199045727
-https://substack.com/@wakhilekeiren/p-197122584
-https://substack.com/@wakhilekeiren/p-195032082
-https://substack.com/@wakhilekeiren/p-194775616
+(https://substack.com/@wakhilekeiren/p-211882139) 
+(https://substack.com/@wakhilekeiren/p-211546340)
+(https://substack.com/@wakhilekeiren/p-204438305)
+(https://substack.com/@wakhilekeiren/p-202690370)
+(https://substack.com/@wakhilekeiren/p-200988351)
+(https://substack.com/@wakhilekeiren/p-200982839)
+(https://substack.com/@wakhilekeiren/p-199452221)
+(https://substack.com/@wakhilekeiren/p-199051609)
+(https://substack.com/@wakhilekeiren/p-199050188)
+(https://substack.com/@wakhilekeiren/p-199045727)
+(https://substack.com/@wakhilekeiren/p-197122584)
+(https://substack.com/@wakhilekeiren/p-195032082)
+Hatred and Humanity (https://substack.com/@wakhilekeiren/p-194775616)
