@@ -43,7 +43,25 @@ The site is:
 
 ## File Structure
 
----
+portfolio/
+├── index.html ← the whole site
+├── portrait.jpg ← About image
+├── README.md
+├── LICENSE
+├── SECURITY.md
+├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
+├── images/ ← all work images
+│ ├── Screenshot 2026-09-20 144958.png
+│ ├── Screenshot 2026-09-20 144802.png
+│ ├── 566204979_....jpg
+│ ├── 740788259_....jpg
+│ └── ...
+└── .github/
+├── ISSUE_TEMPLATE/
+│ ├── bug_report.md
+│ └── feature_request.md
+└── PULL_REQUEST_TEMPLATE.md
 
 ## Performance
 
