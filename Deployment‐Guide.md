@@ -38,4 +38,4 @@ GitHub takes 1–3 minutes to build and deploy.
 
 ### Step 5: Visit
 
-Your site is live at:
+Your site is live at: https://your-username.github.io/portfolio/
