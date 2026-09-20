@@ -39,3 +39,27 @@ GitHub takes 1–3 minutes to build and deploy.
 ### Step 5: Visit
 
 Your site is live at: https://your-username.github.io/portfolio/
+
+
+---
+
+## Updating the Site
+
+1. Go to your repo
+2. Click `index.html` → pencil icon (Edit)
+3. Make your changes
+4. Scroll down → Commit changes
+5. Wait 1–2 minutes
+6. Hard refresh your browser (`Ctrl + Shift + R`)
+
+---
+
+## Adding Images
+
+1. Click **Add file → Upload files**
+2. Drag your images into the `images/` folder
+3. Commit
+4. Reference them in `index.html` as `images/filename.jpg`
+
+**Important:** If a filename has spaces, encode them as `%20` in the HTML. For example:
+
